@@ -1,0 +1,784 @@
+---
+import ProjectCard from "./ProjectCard.astro";
+
+interface Props {
+  number: string;
+}
+
+const { number } = Astro.props;
+---
+
+<ProjectCard
+  number={number}
+  variant="project-charity"
+  tags={[
+    "WordPress",
+    "PHP",
+    "Elementor",
+    "Custom Plugins",
+    "Theme Development",
+    "Microsoft Azure",
+    "Security",
+  ]}
+  type="WordPress / Cloud"
+  year="Ongoing"
+  context="Production Charity Website"
+  href="https://www.teamrainbow.org.au/"
+>
+  <div slot="content" class="project-details">
+    <h3>Team Rainbow Queensland</h3>
+
+    <p class="project-description">
+      Ongoing development and technical management of the Team Rainbow
+      Queensland website, supporting a community organisation that provides
+      social, sporting and recreational activities across Queensland.
+    </p>
+
+    <p class="project-description">
+      My work includes WordPress administration, Elementor page development,
+      custom PHP plugins, theme development, website security and management of
+      the site's Microsoft Azure hosting environment.
+    </p>
+
+    <p class="project-role">
+      <span>ROLE</span>
+      WordPress development · Custom PHP · Website administration · Security ·
+      Azure infrastructure
+    </p>
+  </div>
+
+  <div slot="preview" class="charity-preview">
+    <div class="charity-grid" aria-hidden="true"></div>
+
+    <div class="charity-architecture">
+      <div class="charity-services charity-services-left">
+        <div class="charity-node">
+          <span class="charity-node-icon">WP</span>
+
+          <div>
+            <span class="charity-node-label">CMS</span>
+            <strong>WordPress</strong>
+            <small>Administration · Elementor</small>
+          </div>
+        </div>
+
+        <div class="charity-node">
+          <span class="charity-node-icon">&lt;/&gt;</span>
+
+          <div>
+            <span class="charity-node-label">DEVELOPMENT</span>
+            <strong>Custom PHP</strong>
+            <small>Plugins · Theme development</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="charity-core">
+        <span class="charity-live">
+          <span class="charity-live-dot"></span>
+          LIVE PRODUCTION SITE
+        </span>
+
+        <div
+          class="charity-core-ring charity-core-ring-one"
+          aria-hidden="true"
+        ></div>
+        <div
+          class="charity-core-ring charity-core-ring-two"
+          aria-hidden="true"
+        ></div>
+
+        <div class="charity-brand">
+          <span>TEAM</span>
+          <strong>RAINBOW</strong>
+        </div>
+
+        <div class="rainbow-line" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <p>Queensland</p>
+
+        <div class="charity-features">
+          <span>EVENTS</span>
+          <span>GALLERY</span>
+          <span>COMMUNITY</span>
+        </div>
+      </div>
+
+      <div class="charity-services charity-services-right">
+        <div class="charity-node">
+          <span class="charity-node-icon">AZ</span>
+
+          <div>
+            <span class="charity-node-label">INFRASTRUCTURE</span>
+            <strong>Microsoft Azure</strong>
+            <small>Hosting · Server management</small>
+          </div>
+        </div>
+
+        <div class="charity-node">
+          <span class="charity-node-icon">✓</span>
+
+          <div>
+            <span class="charity-node-label">OPERATIONS</span>
+            <strong>Security & Admin</strong>
+            <small>Hardening · Maintenance</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="charity-operations">
+      <span class="charity-operation-status">
+        <span></span>
+        ONGOING DEVELOPMENT + OPERATIONS
+      </span>
+
+      <span class="charity-operation-flow">WORDPRESS → PHP → AZURE</span>
+    </div>
+
+    <div class="preview-info">
+      <span class="preview-label">PROJECT {number}</span>
+
+      <span class="preview-title">
+        DEVELOPMENT · INFRASTRUCTURE · ADMINISTRATION
+      </span>
+    </div>
+  </div>
+</ProjectCard>
+
+<style>
+  .project-role {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    margin: 0 0 25px;
+
+    color: #9ba7b5;
+
+    font-size: 0.72rem;
+    line-height: 1.6;
+    letter-spacing: 0.04em;
+  }
+
+  .project-role span {
+    color: var(--color-cyan);
+
+    font-weight: 700;
+    letter-spacing: 0.12em;
+  }
+
+  .project-details h3 {
+    margin: 0 0 20px;
+    font-size: clamp(1.8rem, 3vw, 2.8rem);
+    letter-spacing: -0.03em;
+  }
+
+  .project-description {
+    max-width: 650px;
+    margin: 0 0 25px;
+    color: #9ba7b5;
+    line-height: 1.8;
+  }
+
+  .charity-preview,
+  .charity-preview * {
+    box-sizing: border-box;
+  }
+
+  /* ─────────────────────────────
+     Team Rainbow preview
+  ───────────────────────────── */
+
+  .charity-preview {
+    position: relative;
+    grid-column: 1 / -1;
+
+    min-height: 390px;
+    margin-top: 40px;
+
+    overflow: hidden;
+
+    border: 1px solid rgb(91 206 250 / 20%);
+    border-radius: 4px;
+
+    background:
+      radial-gradient(
+        circle at 50% 45%,
+        rgb(91 206 250 / 10%),
+        transparent 42%
+      ),
+      linear-gradient(135deg, #0b1420 0%, #071019 55%, #080d14 100%);
+
+    box-shadow:
+      inset 0 0 50px rgb(91 206 250 / 4%),
+      0 0 30px rgb(74 144 226 / 5%);
+  }
+
+  .charity-grid {
+    position: absolute;
+    inset: 0;
+
+    background-image:
+      linear-gradient(rgb(91 206 250 / 5%) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(91 206 250 / 5%) 1px, transparent 1px);
+
+    background-size: 32px 32px;
+
+    mask-image: radial-gradient(circle, black 15%, transparent 78%);
+
+    pointer-events: none;
+  }
+
+  .charity-architecture {
+    position: relative;
+    z-index: 2;
+
+    display: grid;
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(0, 1.2fr)
+      minmax(0, 1fr);
+
+    align-items: center;
+
+    gap: 36px;
+
+    padding: 55px 45px 28px;
+  }
+
+  .charity-services {
+    display: grid;
+    gap: 22px;
+  }
+
+  .charity-node {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+
+    min-width: 0;
+    overflow-wrap: anywhere;
+    min-height: 76px;
+
+    padding: 14px;
+
+    border: 1px solid rgb(91 206 250 / 16%);
+    border-radius: 4px;
+
+    background: rgb(91 206 250 / 4%);
+
+    transition:
+      transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+      border-color 0.4s ease,
+      background 0.4s ease;
+  }
+
+  .charity-services-left .charity-node::after,
+  .charity-services-right .charity-node::before {
+    content: "";
+
+    position: absolute;
+    top: 50%;
+
+    width: 37px;
+    height: 1px;
+
+    background: rgb(91 206 250 / 35%);
+  }
+
+  .charity-services-left .charity-node::after {
+    right: -37px;
+  }
+
+  .charity-services-right .charity-node::before {
+    left: -37px;
+  }
+
+  .charity-node-icon {
+    display: grid;
+    place-items: center;
+
+    flex: 0 0 38px;
+
+    width: 38px;
+    height: 38px;
+
+    border: 1px solid rgb(91 206 250 / 28%);
+    border-radius: 4px;
+
+    color: var(--color-cyan);
+
+    font-family: var(--font-display);
+    font-size: 0.68rem;
+    font-weight: 700;
+
+    background: rgb(5 7 11 / 55%);
+  }
+
+  .charity-node > div {
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+  }
+
+  .charity-node-label {
+    margin-bottom: 3px;
+
+    color: var(--color-cyan);
+
+    font-size: 0.5rem;
+    font-weight: 700;
+
+    letter-spacing: 0.14em;
+  }
+
+  .charity-node strong {
+    color: var(--color-text);
+
+    font-family: var(--font-display);
+    font-size: 0.78rem;
+  }
+
+  .charity-node small {
+    margin-top: 3px;
+
+    color: #7d8997;
+
+    font-size: 0.55rem;
+    line-height: 1.4;
+  }
+
+  /* Central Team Rainbow site */
+
+  .charity-core {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    min-height: 225px;
+
+    padding: 35px 22px;
+
+    overflow: hidden;
+
+    border: 1px solid rgb(91 206 250 / 32%);
+    border-radius: 6px;
+
+    background:
+      radial-gradient(
+        circle at 50% 40%,
+        rgb(91 206 250 / 13%),
+        transparent 58%
+      ),
+      rgb(5 7 11 / 82%);
+
+    box-shadow:
+      inset 0 0 35px rgb(91 206 250 / 5%),
+      0 0 35px rgb(74 144 226 / 8%);
+
+    transition:
+      transform 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+      border-color 0.5s ease,
+      box-shadow 0.5s ease;
+  }
+
+  .charity-live {
+    position: absolute;
+    top: 14px;
+    left: 16px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 7px;
+
+    color: #82909f;
+
+    font-size: 0.48rem;
+    font-weight: 700;
+
+    letter-spacing: 0.12em;
+  }
+
+  .charity-live-dot {
+    width: 6px;
+    height: 6px;
+
+    border-radius: 50%;
+
+    background: var(--color-green);
+
+    box-shadow:
+      0 0 7px var(--color-green),
+      0 0 14px rgb(163 205 168 / 40%);
+
+    animation: charityStatusPulse 2.4s ease-in-out infinite;
+  }
+
+  @keyframes charityStatusPulse {
+    0%,
+    100% {
+      opacity: 0.5;
+    }
+
+    50% {
+      opacity: 1;
+    }
+  }
+
+  .charity-core-ring {
+    position: absolute;
+
+    border: 1px solid rgb(91 206 250 / 7%);
+    border-top: 2px solid #5bcefa;
+    border-right-color: rgb(91 206 250 / 38%);
+    border-radius: 50%;
+
+    pointer-events: none;
+    animation: charityOrbitTrail 6s linear infinite;
+  }
+
+  .charity-core-ring-one {
+    width: 180px;
+    height: 180px;
+    animation-duration: 8s;
+    animation-direction: reverse;
+  }
+
+  .charity-core-ring-two {
+    width: 235px;
+    height: 235px;
+  }
+
+  @keyframes charityOrbitTrail {
+    from {
+      transform: rotate(0deg);
+    }
+
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  .charity-brand {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    line-height: 0.95;
+  }
+
+  .charity-brand span {
+    color: #a3afbb;
+
+    font-size: 0.58rem;
+    font-weight: 700;
+
+    letter-spacing: 0.25em;
+  }
+
+  .charity-brand strong {
+    margin-top: 6px;
+
+    color: var(--color-text);
+
+    font-family: var(--font-display);
+
+    font-size: clamp(1.3rem, 2vw, 1.85rem);
+
+    letter-spacing: 0.06em;
+  }
+
+  .rainbow-line {
+    position: relative;
+    z-index: 2;
+
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+
+    width: 150px;
+    height: 3px;
+
+    margin: 14px 0;
+  }
+
+  .rainbow-line span:nth-child(1) {
+    background: #e45757;
+  }
+
+  .rainbow-line span:nth-child(2) {
+    background: #e8a54b;
+  }
+
+  .rainbow-line span:nth-child(3) {
+    background: #e4d65c;
+  }
+
+  .rainbow-line span:nth-child(4) {
+    background: #70bb7a;
+  }
+
+  .rainbow-line span:nth-child(5) {
+    background: #5bcefa;
+  }
+
+  .rainbow-line span:nth-child(6) {
+    background: #9278ca;
+  }
+
+  .charity-core > p {
+    position: relative;
+    z-index: 2;
+
+    margin: 0;
+
+    color: var(--color-text-muted);
+
+    font-size: 0.62rem;
+
+    letter-spacing: 0.08em;
+  }
+
+  .charity-features {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 7px;
+
+    margin-top: 20px;
+  }
+
+  .charity-features span {
+    padding: 4px 7px;
+
+    border: 1px solid rgb(91 206 250 / 18%);
+    border-radius: 2px;
+
+    color: #778696;
+
+    font-size: 0.47rem;
+    font-weight: 700;
+
+    letter-spacing: 0.1em;
+  }
+
+  /* Bottom operations display */
+
+  .charity-operations {
+    position: relative;
+    z-index: 3;
+    margin: 0 20px 14px;
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 12px 20px;
+    flex-wrap: wrap;
+
+    padding: 10px 13px;
+
+    border: 1px solid rgb(91 206 250 / 10%);
+    border-radius: 3px;
+
+    background: rgb(5 7 11 / 70%);
+  }
+
+  .charity-operation-status {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    color: #718092;
+
+    font-size: 0.5rem;
+    font-weight: 700;
+
+    letter-spacing: 0.1em;
+  }
+
+  .charity-operation-status > span {
+    flex: 0 0 5px;
+    width: 5px;
+    height: 5px;
+
+    border-radius: 50%;
+
+    background: var(--color-cyan);
+
+    box-shadow: 0 0 8px rgb(91 206 250 / 70%);
+  }
+
+  .charity-operation-flow {
+    color: #657383;
+
+    font-size: 0.5rem;
+    font-weight: 700;
+
+    letter-spacing: 0.1em;
+  }
+
+  /* Keep footer content in flow so wrapped labels cannot overlap. */
+  .preview-info {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin: 0 20px 14px;
+  }
+
+  .preview-label {
+    color: var(--color-cyan);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+  }
+
+  .preview-title {
+    color: var(--color-text-muted);
+    font-size: 0.6rem;
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  /* Hover */
+
+  :global(.project-charity:hover) .charity-core {
+    transform: translateY(-3px);
+
+    border-color: rgb(91 206 250 / 50%);
+
+    box-shadow:
+      inset 0 0 40px rgb(91 206 250 / 7%),
+      0 0 40px rgb(74 144 226 / 12%);
+  }
+
+  :global(.project-charity:hover) .charity-services-left .charity-node {
+    transform: translateX(3px);
+
+    border-color: rgb(91 206 250 / 30%);
+  }
+
+  :global(.project-charity:hover) .charity-services-right .charity-node {
+    transform: translateX(-3px);
+
+    border-color: rgb(91 206 250 / 30%);
+  }
+
+  /* Responsive */
+
+  @media (max-width: 900px) {
+    .charity-architecture {
+      gap: 22px;
+
+      padding-right: 28px;
+      padding-left: 28px;
+    }
+
+    .charity-services-left .charity-node::after,
+    .charity-services-right .charity-node::before {
+      width: 23px;
+    }
+
+    .charity-services-left .charity-node::after {
+      right: -23px;
+    }
+
+    .charity-services-right .charity-node::before {
+      left: -23px;
+    }
+  }
+
+  @media (max-width: 700px) {
+    .charity-preview {
+      min-height: auto;
+    }
+
+    .charity-architecture {
+      grid-template-columns: 1fr;
+
+      gap: 18px;
+
+      padding: 34px 24px 24px;
+    }
+
+    .charity-core {
+      order: -1;
+
+      min-height: 200px;
+    }
+
+    .charity-services {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+
+      gap: 12px;
+    }
+
+    .charity-services-left .charity-node::after,
+    .charity-services-right .charity-node::before {
+      display: none;
+    }
+  }
+
+  @media (max-width: 500px) {
+    .charity-architecture {
+      padding-right: 18px;
+      padding-left: 18px;
+    }
+
+    .charity-services {
+      grid-template-columns: 1fr;
+    }
+
+    .charity-operation-flow {
+      display: none;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .charity-live-dot,
+    .charity-core-ring {
+      animation: none;
+    }
+
+    .charity-core,
+    .charity-node {
+      transition: none;
+    }
+
+    :global(.project-charity:hover) .charity-core,
+    :global(.project-charity:hover) .charity-node {
+      transform: none;
+    }
+  }
+</style>
