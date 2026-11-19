@@ -71,10 +71,10 @@ const projectClass = ['project', variant].filter(Boolean).join(' ');
 
     padding: 50px;
 
-    border: 1px solid rgb(91 206 250 / 10%);
+    border: 1px solid rgb(67 28 93 / 10%);
     border-radius: 4px;
 
-    background: rgb(255 255 255 / 1%);
+    background: var(--color-surface);
 
     transition:
       border-color 0.4s ease,
@@ -82,8 +82,8 @@ const projectClass = ['project', variant].filter(Boolean).join(' ');
   }
 
   .project:hover {
-    border-color: rgb(91 206 250 / 22%);
-    background: rgb(91 206 250 / 2%);
+    border-color: rgb(67 28 93 / 22%);
+    background: rgb(67 28 93 / 2%);
   }
 
   .project-number {
@@ -108,16 +108,16 @@ const projectClass = ['project', variant].filter(Boolean).join(' ');
     margin: 0 0 14px;
     padding: 14px;
 
-    border: 1px solid rgb(91 206 250 / 12%);
+    border: 1px solid rgb(67 28 93 / 12%);
     border-radius: 4px;
 
-    background: rgb(91 206 250 / 2%);
+    background: rgb(67 28 93 / 2%);
   }
 
   .project-tags span {
     padding: 6px 10px;
 
-    border: 1px solid rgb(91 206 250 / 22%);
+    border: 1px solid rgb(67 28 93 / 22%);
     border-radius: 3px;
 
     color: var(--color-cyan);
@@ -136,14 +136,14 @@ const projectClass = ['project', variant].filter(Boolean).join(' ');
     margin: 0 0 24px;
     padding: 14px;
 
-    border: 1px solid rgb(91 206 250 / 10%);
+    border: 1px solid rgb(67 28 93 / 10%);
     border-radius: 4px;
 
-    background: rgb(255 255 255 / 1%);
+    background: var(--color-surface);
   }
 
   .project-meta span {
-    color: #9ba7b5;
+    color: var(--color-text-muted);
 
     font-size: 0.68rem;
     font-weight: 700;

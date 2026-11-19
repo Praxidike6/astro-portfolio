@@ -69,7 +69,7 @@ const {number} = Astro.props;
 
     margin: 0 0 25px;
 
-    color: #9ba7b5;
+    color: var(--color-text-muted);
 
     font-size: 0.72rem;
     line-height: 1.6;
@@ -95,7 +95,7 @@ const {number} = Astro.props;
 
     margin: 0 0 25px;
 
-    color: #9ba7b5;
+    color: var(--color-text-muted);
 
     line-height: 1.8;
   }
@@ -109,12 +109,12 @@ const {number} = Astro.props;
 
     overflow: visible;
 
-    border: 1px solid rgb(91 206 250 / 12%);
+    border: 1px solid rgb(67 28 93 / 12%);
 
     background:
       radial-gradient(
         circle at 50% 50%,
-        rgb(91 206 250 / 10%),
+        rgb(67 28 93 / 10%),
         transparent 55%
       ),
       var(--color-background);
@@ -148,7 +148,7 @@ const {number} = Astro.props;
 
     box-shadow:
       0 0 8px var(--color-cyan),
-      0 0 16px rgb(91 206 250 / 40%);
+      0 0 16px rgb(67 28 93 / 40%);
 
     opacity: 0.6;
 
@@ -213,8 +213,8 @@ const {number} = Astro.props;
     inset: 0;
 
     background-image:
-      linear-gradient(rgb(91 206 250 / 5%) 1px, transparent 1px),
-      linear-gradient(90deg, rgb(91 206 250 / 5%) 1px, transparent 1px);
+      linear-gradient(rgb(67 28 93 / 5%) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(67 28 93 / 5%) 1px, transparent 1px);
 
     background-size: 30px 30px;
 
@@ -246,18 +246,11 @@ const {number} = Astro.props;
 
     border-radius: 50%;
 
-    background: radial-gradient(
-      circle at 35% 30%,
-      white 0%,
-      var(--color-cyan) 8%,
-      var(--color-blue) 35%,
-      #101722 70%,
-      #05070b 100%
-    );
+    background: var(--globe-fill);
 
     box-shadow:
-      0 0 30px rgb(91 206 250 / 25%),
-      0 0 80px rgb(74 144 226 / 15%);
+      0 0 30px rgb(67 28 93 / 25%),
+      0 0 55px rgb(224 89 21 / 12%);
 
     transition:
       transform 0.8s cubic-bezier(0.16, 1, 0.3, 1),
@@ -283,7 +276,7 @@ const {number} = Astro.props;
     width: 210px;
     height: 90px;
 
-    border: 1px solid rgb(91 206 250 / 35%);
+    border: 1px solid rgb(224 89 21 / 55%);
     border-radius: 50%;
 
     pointer-events: none;
@@ -327,7 +320,7 @@ const {number} = Astro.props;
 
     box-shadow:
       0 0 8px var(--color-cyan),
-      0 0 18px rgb(91 206 250 / 60%);
+      0 0 18px rgb(67 28 93 / 60%);
 
     animation: previewOrbitPoint 4s linear infinite;
   }
@@ -375,7 +368,7 @@ const {number} = Astro.props;
   }
 
   :global(.project:hover) .project-preview {
-    border-color: rgb(91 206 250 / 35%);
+    border-color: rgb(67 28 93 / 35%);
   }
 
   :global(.project:hover) .preview-grid {
@@ -386,8 +379,8 @@ const {number} = Astro.props;
     transform: scale(1.08);
 
     box-shadow:
-      0 0 40px rgb(91 206 250 / 35%),
-      0 0 100px rgb(74 144 226 / 20%);
+      0 0 40px rgb(67 28 93 / 35%),
+      0 0 100px rgb(224 89 21 / 20%);
   }
 
   @media (prefers-reduced-motion: reduce) {

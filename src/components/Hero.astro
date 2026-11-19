@@ -9,8 +9,8 @@ import Orb from './Orb.astro';
     </p>
 
     <h1>
-      <span class='first-name hero-reveal hero-reveal-2'>Stuart</span>
-      <span class='last-name hero-reveal hero-reveal-3'>McDonnell</span>
+      <span class='first-name hero-reveal hero-reveal-2'><span class='name-accent'>S</span>tuart</span>
+      <span class='last-name hero-reveal hero-reveal-3'><span class='name-accent'>M</span>c<span class='name-accent'>D</span>onnell</span>
     </h1>
 
     <p class='intro hero-reveal hero-reveal-4'>
@@ -72,9 +72,13 @@ import Orb from './Orb.astro';
     display: flex;
     flex-direction: column;
 
-    font-size: clamp(4rem, 9vw, 8rem);
-    line-height: 0.82;
-    letter-spacing: -0.06em;
+    font-size: clamp(3.5rem, 7.6vw, 6.8rem);
+    line-height: 1.02;
+    letter-spacing: -0.045em;
+  }
+
+  .name-accent {
+    color: #e05915;
   }
 
   .first-name {
@@ -82,18 +86,13 @@ import Orb from './Orb.astro';
   }
 
   .last-name {
-    font-weight: 700;
+    font-weight: 500;
 
-    background: linear-gradient(
-      135deg,
-      #ffffff 0%,
-      var(--color-cyan) 55%,
-      var(--color-blue) 100%
-    );
-
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
+    color: var(--palette-purple);
+    text-decoration: underline;
+    text-decoration-color: var(--palette-orange);
+    text-decoration-thickness: 0.035em;
+    text-underline-offset: 0.12em;
   }
 
   /* --------------------------------
@@ -104,7 +103,7 @@ import Orb from './Orb.astro';
     max-width: 550px;
     margin: 35px 0 0;
 
-    color: #9ba7b5;
+    color: var(--color-text-muted);
 
     font-size: 1.1rem;
     line-height: 1.8;
@@ -131,8 +130,8 @@ import Orb from './Orb.astro';
 
     color: var(--color-cyan);
 
-    font-size: 0.75rem;
-    font-weight: 700;
+    font-size: 1rem;
+    font-weight: 600;
     letter-spacing: 0.08em;
 
     transition:
@@ -149,8 +148,13 @@ import Orb from './Orb.astro';
     transform: translateY(-2px);
 
     box-shadow:
-      0 0 15px rgb(91 206 250 / 25%),
-      0 0 30px rgb(91 206 250 / 10%);
+      0 0 15px rgb(67 28 93 / 25%),
+      0 0 30px rgb(67 28 93 / 10%);
+  }
+
+  .hero-actions a:first-child {
+    background: var(--palette-yellow);
+    color: var(--palette-purple);
   }
 
   /* --------------------------------
@@ -199,8 +203,8 @@ import Orb from './Orb.astro';
     }
 
     h1 {
-      font-size: clamp(3.2rem, 15vw, 5.5rem);
-      line-height: 0.88;
+      font-size: clamp(2.7rem, 11.7vw, 5.5rem);
+      line-height: 1.02;
     }
 
     @media (max-width: 500px) {
