@@ -3,25 +3,42 @@
      Colours
   ───────────────────────────── */
 
-  --color-background: #05070b;
-  --color-background-soft: #0b1018;
-  --color-surface: #101722;
-  --color-surface-light: #172131;
+  --palette-silver: #bccbde;
+  --palette-blue: #c2dde6;
+  --palette-purple: #431c5d;
+  --palette-orange: #e05915;
+  --palette-yellow: #cdd422;
 
-  --color-text: #f5f5f5;
-  --color-text-muted: #9ba7b5;
+  --color-background: var(--palette-silver);
+  --color-background-soft: var(--palette-silver);
+  --color-surface: var(--palette-blue);
+  --color-surface-light: var(--palette-blue);
+  --color-text: var(--palette-purple);
+  --color-text-muted: var(--palette-purple);
 
-  --color-blue: #4a90e2;
-  --color-cyan: #5bcefa;
-  --color-green: #a3cda8;
-  --color-cream: #f0e1b4;
+  /* Shared palette for both animated globes. */
+  --globe-highlight: color-mix(in srgb, var(--palette-orange) 35%, white);
+  --globe-light: color-mix(in srgb, var(--palette-orange) 75%, white);
+  --globe-mid: #e05915;
+  --globe-shadow: color-mix(in srgb, var(--palette-orange) 80%, black);
+  --globe-edge: color-mix(in srgb, var(--palette-orange) 60%, black);
+  --globe-ring: var(--palette-orange);
+  --globe-fill: radial-gradient(circle at 32% 27%,
+    var(--globe-highlight) 0%, var(--globe-light) 18%,
+    var(--globe-mid) 42%, var(--globe-shadow) 85%, var(--globe-edge) 100%);
+
+  --color-accent: var(--palette-orange);
+  --color-blue: var(--palette-blue);
+  --color-cyan: var(--palette-purple);
+  --color-green: var(--palette-purple);
+  --color-cream: var(--palette-yellow);
 
   /* ─────────────────────────────
      Typography
   ───────────────────────────── */
 
-  --font-display: "Space Grotesk", sans-serif;
-  --font-body: "Plus Jakarta Sans", sans-serif;
+  --font-display: "Bitter Variable", Georgia, serif;
+  --font-body: "Source Sans 3 Variable", "Segoe UI", sans-serif;
 
   /* ─────────────────────────────
      Layout
@@ -52,8 +69,8 @@
      Borders
   ───────────────────────────── */
 
-  --border-subtle: rgb(255 255 255 / 10%);
-  --border-accent: rgb(91 206 250 / 40%);
+  --border-subtle: rgb(67 28 93 / 18%);
+  --border-accent: rgb(67 28 93 / 40%);
 
   /* ─────────────────────────────
      Animation
@@ -109,6 +126,8 @@ h4,
 h5,
 h6 {
   font-family: var(--font-display);
+  font-weight: 500;
+  font-optical-sizing: auto;
 }
 
 /* ─────────────────────────────
@@ -319,4 +338,16 @@ h6 {
     opacity: 1;
     transform: none;
   }
+}
+/* Visible keyboard focus on the warm surfaces. */
+a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--palette-purple);
+  outline-offset: 5px;
+}
+
+::selection { background: var(--palette-yellow); color: var(--palette-purple); }
+
+/* Orange initials for the four numbered section headings. */
+:is(#about, #skills, #work, #experience) h2::first-letter {
+  color: var(--palette-orange);
 }

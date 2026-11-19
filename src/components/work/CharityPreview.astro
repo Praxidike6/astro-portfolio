@@ -161,7 +161,7 @@ const { number } = Astro.props;
 
     margin: 0 0 25px;
 
-    color: #9ba7b5;
+    color: var(--color-text-muted);
 
     font-size: 0.72rem;
     line-height: 1.6;
@@ -184,7 +184,7 @@ const { number } = Astro.props;
   .project-description {
     max-width: 650px;
     margin: 0 0 25px;
-    color: #9ba7b5;
+    color: var(--color-text-muted);
     line-height: 1.8;
   }
 
@@ -206,20 +206,20 @@ const { number } = Astro.props;
 
     overflow: hidden;
 
-    border: 1px solid rgb(91 206 250 / 20%);
+    border: 1px solid rgb(67 28 93 / 20%);
     border-radius: 4px;
 
     background:
       radial-gradient(
         circle at 50% 45%,
-        rgb(91 206 250 / 10%),
+        rgb(67 28 93 / 10%),
         transparent 42%
       ),
-      linear-gradient(135deg, #0b1420 0%, #071019 55%, #080d14 100%);
+      linear-gradient(135deg, #bccbde 0%, #c2dde6 55%, #bccbde 100%);
 
     box-shadow:
-      inset 0 0 50px rgb(91 206 250 / 4%),
-      0 0 30px rgb(74 144 226 / 5%);
+      inset 0 0 50px rgb(67 28 93 / 4%),
+      0 0 30px rgb(224 89 21 / 5%);
   }
 
   .charity-grid {
@@ -227,8 +227,8 @@ const { number } = Astro.props;
     inset: 0;
 
     background-image:
-      linear-gradient(rgb(91 206 250 / 5%) 1px, transparent 1px),
-      linear-gradient(90deg, rgb(91 206 250 / 5%) 1px, transparent 1px);
+      linear-gradient(rgb(67 28 93 / 5%) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(67 28 93 / 5%) 1px, transparent 1px);
 
     background-size: 32px 32px;
 
@@ -273,10 +273,10 @@ const { number } = Astro.props;
 
     padding: 14px;
 
-    border: 1px solid rgb(91 206 250 / 16%);
+    border: 1px solid rgb(67 28 93 / 16%);
     border-radius: 4px;
 
-    background: rgb(91 206 250 / 4%);
+    background: rgb(67 28 93 / 4%);
 
     transition:
       transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
@@ -294,7 +294,7 @@ const { number } = Astro.props;
     width: 37px;
     height: 1px;
 
-    background: rgb(91 206 250 / 35%);
+    background: rgb(67 28 93 / 35%);
   }
 
   .charity-services-left .charity-node::after {
@@ -314,16 +314,16 @@ const { number } = Astro.props;
     width: 38px;
     height: 38px;
 
-    border: 1px solid rgb(91 206 250 / 28%);
+    border: 1px solid rgb(67 28 93 / 28%);
     border-radius: 4px;
 
     color: var(--color-cyan);
 
-    font-family: var(--font-display);
+    font-family: var(--font-body);
     font-size: 0.68rem;
     font-weight: 700;
 
-    background: rgb(5 7 11 / 55%);
+    background: rgb(194 221 230 / 85%);
   }
 
   .charity-node > div {
@@ -347,14 +347,14 @@ const { number } = Astro.props;
   .charity-node strong {
     color: var(--color-text);
 
-    font-family: var(--font-display);
+    font-family: var(--font-body);
     font-size: 0.78rem;
   }
 
   .charity-node small {
     margin-top: 3px;
 
-    color: #7d8997;
+    color: var(--color-text-muted);
 
     font-size: 0.55rem;
     line-height: 1.4;
@@ -377,20 +377,20 @@ const { number } = Astro.props;
 
     overflow: hidden;
 
-    border: 1px solid rgb(91 206 250 / 32%);
+    border: 1px solid rgb(67 28 93 / 32%);
     border-radius: 6px;
 
     background:
       radial-gradient(
         circle at 50% 40%,
-        rgb(91 206 250 / 13%),
+        rgb(67 28 93 / 13%),
         transparent 58%
       ),
-      rgb(5 7 11 / 82%);
+      rgb(194 221 230 / 95%);
 
     box-shadow:
-      inset 0 0 35px rgb(91 206 250 / 5%),
-      0 0 35px rgb(74 144 226 / 8%);
+      inset 0 0 35px rgb(67 28 93 / 5%),
+      0 0 35px rgb(224 89 21 / 8%);
 
     transition:
       transform 0.5s cubic-bezier(0.16, 1, 0.3, 1),
@@ -408,7 +408,7 @@ const { number } = Astro.props;
 
     gap: 7px;
 
-    color: #82909f;
+    color: var(--color-text-muted);
 
     font-size: 0.48rem;
     font-weight: 700;
@@ -426,7 +426,7 @@ const { number } = Astro.props;
 
     box-shadow:
       0 0 7px var(--color-green),
-      0 0 14px rgb(163 205 168 / 40%);
+      0 0 14px rgb(205 212 34 / 40%);
 
     animation: charityStatusPulse 2.4s ease-in-out infinite;
   }
@@ -445,9 +445,9 @@ const { number } = Astro.props;
   .charity-core-ring {
     position: absolute;
 
-    border: 1px solid rgb(91 206 250 / 7%);
-    border-top: 2px solid #5bcefa;
-    border-right-color: rgb(91 206 250 / 38%);
+    border: 1px solid rgb(67 28 93 / 7%);
+    border-top: 2px solid var(--color-cyan);
+    border-right-color: rgb(67 28 93 / 38%);
     border-radius: 50%;
 
     pointer-events: none;
@@ -489,7 +489,7 @@ const { number } = Astro.props;
   }
 
   .charity-brand span {
-    color: #a3afbb;
+    color: var(--color-text-muted);
 
     font-size: 0.58rem;
     font-weight: 700;
@@ -502,7 +502,7 @@ const { number } = Astro.props;
 
     color: var(--color-text);
 
-    font-family: var(--font-display);
+    font-family: var(--font-body);
 
     font-size: clamp(1.3rem, 2vw, 1.85rem);
 
@@ -576,10 +576,10 @@ const { number } = Astro.props;
   .charity-features span {
     padding: 4px 7px;
 
-    border: 1px solid rgb(91 206 250 / 18%);
+    border: 1px solid rgb(67 28 93 / 18%);
     border-radius: 2px;
 
-    color: #778696;
+    color: var(--color-text-muted);
 
     font-size: 0.47rem;
     font-weight: 700;
@@ -604,10 +604,10 @@ const { number } = Astro.props;
 
     padding: 10px 13px;
 
-    border: 1px solid rgb(91 206 250 / 10%);
+    border: 1px solid rgb(67 28 93 / 10%);
     border-radius: 3px;
 
-    background: rgb(5 7 11 / 70%);
+    background: rgb(194 221 230 / 90%);
   }
 
   .charity-operation-status {
@@ -616,7 +616,7 @@ const { number } = Astro.props;
 
     gap: 8px;
 
-    color: #718092;
+    color: var(--color-text-muted);
 
     font-size: 0.5rem;
     font-weight: 700;
@@ -633,11 +633,11 @@ const { number } = Astro.props;
 
     background: var(--color-cyan);
 
-    box-shadow: 0 0 8px rgb(91 206 250 / 70%);
+    box-shadow: 0 0 8px rgb(67 28 93 / 70%);
   }
 
   .charity-operation-flow {
-    color: #657383;
+    color: var(--color-text-muted);
 
     font-size: 0.5rem;
     font-weight: 700;
@@ -676,23 +676,23 @@ const { number } = Astro.props;
   :global(.project-charity:hover) .charity-core {
     transform: translateY(-3px);
 
-    border-color: rgb(91 206 250 / 50%);
+    border-color: rgb(67 28 93 / 50%);
 
     box-shadow:
-      inset 0 0 40px rgb(91 206 250 / 7%),
-      0 0 40px rgb(74 144 226 / 12%);
+      inset 0 0 40px rgb(67 28 93 / 7%),
+      0 0 40px rgb(224 89 21 / 12%);
   }
 
   :global(.project-charity:hover) .charity-services-left .charity-node {
     transform: translateX(3px);
 
-    border-color: rgb(91 206 250 / 30%);
+    border-color: rgb(67 28 93 / 30%);
   }
 
   :global(.project-charity:hover) .charity-services-right .charity-node {
     transform: translateX(-3px);
 
-    border-color: rgb(91 206 250 / 30%);
+    border-color: rgb(67 28 93 / 30%);
   }
 
   /* Responsive */
